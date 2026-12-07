@@ -14,7 +14,7 @@ font-family:Comic Sans MS;
 color:whitesmoke;
 font:size auto;
 }
-li 
+/*li 
 {
 float: left;
 }
@@ -23,7 +23,7 @@ float: left;
   display: block;
   padding: 8px;
   background-color: rgb(0, 136, 0);
-}
+}*/
 iframe
 {
 display: block;
