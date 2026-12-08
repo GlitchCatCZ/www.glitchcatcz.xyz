@@ -12,11 +12,16 @@
         h2{
             text-align: left;
         }
-        img {
-        max-width: 100%;
-        height: auto;
-        display: block; /* odstraní nechtěnou mezeru pod obrázkem */
+        body img {
+        width: 300px !important;
+        max-width: 100% !important; 
+        height: auto !important;
+        display: block;
         }
+            body img.velky-obrazek {
+        width: 450px !important; /* Větší rozměr pro mřížku 15x15 */
+        margin: 20px auto;
+    }
     </style>
 </head>
 <body>
